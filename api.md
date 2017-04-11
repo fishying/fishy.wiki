@@ -1,1 +1,1 @@
-test
+## GET /api/article/
