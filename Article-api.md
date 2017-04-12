@@ -1,5 +1,3 @@
-## Article
-
 ### GET /api/article/
 
 > 获取所有文章
@@ -92,3 +90,14 @@ page | 文章页数
   }
 }
 ```
+### POST /api/article/
+
+> 添加文章
+
+#### Request Body
+
+```json
+```
+
+#### Res
+
