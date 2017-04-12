@@ -237,3 +237,53 @@ null| null
 }
 ```
 ***
+
+### PUT /api/article/:id
+
+> 更新文章
+
+#### Request Body
+
+```json
+{
+    "id": "58edcb5a4e2c8e13bcb0b7c5",
+    "data": {
+        "enabled": true,
+        "slug": "article title",
+        "vistits": 2,
+        "md": "article content",
+        "cover": "",
+        "title": "article title",
+        "tag": [
+            "tags"
+        ]
+    }
+}
+```
+#### Responent
+
+```json
+{
+    "message": "更改成功",
+    "data": {
+        "_id": "58edcb5a4e2c8e13bcb0b7c5",
+        "slug": "article title",
+        "md": "article content",
+        "title": "article title",
+        "author": "58e26c32dd7f765d90f1586c",
+        "__v": 0,
+        "class": "article",
+        "cover": null,
+        "enabled": true,
+        "update_at": "2017-04-12T06:38:18.009Z",
+        "create_at": "2017-04-12T06:38:18.009Z",
+        "tag": [
+            {
+                "_id": "58edcb5a4e2c8e13bcb0b7c6",
+                "name": "tags"
+            }
+        ],
+        "vistits": 3
+    }
+}
+```
