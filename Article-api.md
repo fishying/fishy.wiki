@@ -9,7 +9,7 @@ key|description
 limit | 一页显示的文章数
 page | 文章页数
 
-#### Res
+#### Responent
 
 ```json
 {
@@ -110,7 +110,31 @@ page | 文章页数
     }
 }
 ```
+#### Responent
 
-#### Res
-
+```json
+{
+    "message": "添加成功",
+    "data": {
+        "_id": "58edcb5a4e2c8e13bcb0b7c5",
+        "slug": "article title",
+        "md": "article content",
+        "title": "article title",
+        "author": "58e26c32dd7f765d90f1586c",
+        "__v": 0,
+        "class": "article",
+        "cover": null,
+        "enabled": true,
+        "update_at": "2017-04-12T06:38:18.009Z",
+        "create_at": "2017-04-12T06:38:18.009Z",
+        "tag": [
+            {
+                "_id": "58edcb5a4e2c8e13bcb0b7c6",
+                "name": "tags"
+            }
+        ],
+        "vistits": 0
+    }
+}
+```
 ***
