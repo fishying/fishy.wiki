@@ -90,6 +90,9 @@ page | 文章页数
   }
 }
 ```
+
+***
+
 ### POST /api/article/
 
 > 添加文章
@@ -97,7 +100,17 @@ page | 文章页数
 #### Request Body
 
 ```json
+{
+    "data":{
+        "tag":["tags"],
+        "md":"article content",
+        "enabled":true,
+        "title":"article title",
+        "cover":""
+    }
+}
 ```
 
 #### Res
 
+***
