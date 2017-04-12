@@ -1,4 +1,4 @@
-## article
+## Article
 
 ### GET /api/article/
 
