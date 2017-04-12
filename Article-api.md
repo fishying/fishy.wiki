@@ -287,3 +287,23 @@ null| null
     }
 }
 ```
+***
+
+### DELETE /api/article/:id
+
+> 更新文章
+
+#### Request Body
+
+```json
+{
+    "id": "58edcb5a4e2c8e13bcb0b7c5"
+}
+```
+#### Responent
+
+```json
+{
+    "message": "删除成功"
+}
+```
